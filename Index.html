@@ -1,146 +1,183 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
   <title>Studio Dunia Elite</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
   <style>
-    body {
-      margin: 0;
-      font-family: "Cairo", sans-serif;
-      background-color: #f7f3ee;
-      color: #2a2a2a;
-    }
-    /* Colors */
-    :root {
-      --brown: #5a3e36;
-      --beige: #f7f3ee;
-      --burgundy: #6b0f1a;
-      --white: #ffffff;
-      --black: #000000;
-    }
-    header {
-      background-color: var(--brown);
-      padding: 20px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: var(--white);
-    }
-    .logo {
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-    nav a {
-      color: var(--white);
-      margin-left: 20px;
-      text-decoration: none;
-      font-size: 18px;
-    }
-    .hero {
-      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1400&q=80');
-      height: 80vh;
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: var(--white);
-      padding: 20px;
-    }
-    .hero h1 {
-      font-size: 60px;
-      margin: 0;
-      text-transform: uppercase;
-      font-weight: 800;
-    }
-    .hero p {
-      font-size: 22px;
-      margin-top: 10px;
+    :root{
+      --brown:#5a3e36;
+      --beige:#f7f3ee;
+      --burgundy:#6b0f1a;
+      --white:#ffffff;
+      --black:#000000;
     }
 
-    .section {
-      padding: 80px 40px;
-    }
-    .section-title {
-      font-size: 36px;
-      color: var(--burgundy);
-      margin-bottom: 40px;
-      text-align: center;
-    }
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 30px;
-    }
-    .service-box {
-      background-color: var(--white);
-      padding: 30px;
-      border-radius: 12px;
-      text-align: center;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
-      border-top: 5px solid var(--burgundy);
-    }
-    .service-box h3 {
-      margin-bottom: 10px;
-      font-size: 22px;
-      color: var(--brown);
+    body{
+      margin:0;
+      font-family:'Poppins', sans-serif;
+      background:var(--beige);
+      color:var(--black);
     }
 
-    footer {
-      background-color: var(--black);
-      color: var(--white);
-      text-align: center;
-      padding: 20px;
-      font-size: 16px;
+    header{
+      background:var(--brown);
+      color:var(--white);
+      padding:18px 28px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-family:'Playfair Display', serif;
+      font-size:22px;
+      font-weight:700;
+      letter-spacing:1px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    /* صورة الشعار */
+    .logo-img{
+      height:45px;
+      width:auto;
+      border-radius:8px;
+    }
+
+    nav a{
+      color:var(--white);
+      text-decoration:none;
+      margin-left:18px;
+      font-weight:500;
+    }
+
+    .hero{
+      height:60vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+      background-image:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url('');
+      background-size:cover;
+      background-position:center;
+      color:var(--white);
+    }
+
+    .hero h1{
+      font-family:'Playfair Display', serif;
+    }
+
+    .section{
+      padding:60px 28px;
+    }
+
+    .section-title{
+      color:var(--burgundy);
+      text-align:center;
+      font-size:32px;
+      font-family:'Playfair Display', serif;
+      margin-bottom:30px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .service-box{
+      background:var(--white);
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      border-top:4px solid var(--burgundy);
+      text-align:center;
+    }
+
+    footer{
+      background:var(--black);
+      color:var(--white);
+      text-align:center;
+      padding:18px;
     }
   </style>
 </head>
 <body>
+
+  <!-- HEADER -->
   <header>
-    <div class="logo">Studio Dunia Elite</div>
+    <div class="logo">
+      <img src="logo.png" alt="Studio Dunia Elite" class="logo-img">
+      Studio Dunia Elite
+    </div>
+
     <nav>
-      <a href="#services">الخدمات</a>
-      <a href="#about">من نحن</a>
-      <a href="#contact">تواصل</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">À propos</a>
+      <a href="#services">Services</a>
     </nav>
   </header>
 
+  <!-- HERO -->
   <section class="hero">
     <div>
-      <h1>Luxury Visual Identity</h1>
-      <p>تصاميم فاخرة تعكس هوية مشروعك</p>
+      <h1 style="font-size:40px;margin:0;">Des designs élégants pour refléter l'identité de votre projet</h1>
+      <p style="margin-top:12px;font-size:18px;">Identités visuelles — Publications pour réseaux sociaux — Publicités — Logos</p>
     </div>
   </section>
 
-  <section class="section" id="services">
-    <h2 class="section-title">الخدمات</h2>
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <h2 class="section-title">Services</h2>
     <div class="services">
-      <div class="service-box">
-        <h3>هويات بصرية</h3>
-        <p>إنشاء هوية كاملة للمشاريع بروح فاخرة وأنيقة.</p>
-      </div>
-      <div class="service-box">
-        <h3>منشورات سوشيال ميديا</h3>
-        <p>تصميم محتوى مرئي احترافي ومُلفت.</p>
-      </div>
-      <div class="service-box">
-        <h3>إعلانات</h3>
-        <p>إعلانات عالية الجودة لتمييز مشروعك.</p>
-      </div>
-      <div class="service-box">
-        <h3>شعارات</h3>
-        <p>تصميم لوجوهات فريدة بأسلوب يعكس هوية العلامة.</p>
-      </div>
+      <div class="service-box"><h3>Identité Visuelle</h3><p>Une identité complète et élégante</p></div>
+      <div class="service-box"><h3>Publications Réseaux Sociaux</h3><p>Designs attractifs et prêts à l'emploi</p></div>
+      <div class="service-box"><h3>Publicités</h3><p>Créations publicitaires professionnelles</p></div>
+      <div class="service-box"><h3>Logos</h3><p>Logotypes uniques et créatifs</p></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">À propos</h2>
+    <p style="text-align:center;max-width:700px;margin:auto;font-size:18px;">
+      Je suis Dunia, créatrice de contenu visuel et designer graphique.  
+      J’aide les entrepreneurs et les marques à construire une identité professionnelle  
+      grâce à des designs modernes, élégants et adaptés à leur vision.  
+      Mon objectif est de donner à chaque projet une image forte et mémorable.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact</h2>
+    <p style="text-align:center;font-size:18px;">
+      Pour discuter de votre projet, n'hésitez pas à m’envoyer un message via la zone de discussion ci-dessous.
+    </p>
+
+    <div style="max-width:450px;margin:auto;background:white;padding:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+      <p style="margin:0 0 10px 0;font-weight:bold;">Envoyez-moi un message :</p>
+      <textarea style="width:100%;height:120px;padding:10px;border-radius:8px;border:1px solid #ccc;"></textarea>
+      <button style="margin-top:10px;width:100%;padding:12px;background:var(--burgundy);color:white;border:none;border-radius:8px;cursor:pointer;">
+        Envoyer
+      </button>
     </div>
   </section>
 
   <footer>
-    © 2025 Studio Dunia Elite — جميع الحقوق محفوظة
+    © <span id="yr"></span> Studio Dunia Elite — Tous droits réservés
   </footer>
 
+  <script>
+    document.getElementById('yr').innerText=new Date().getFullYear()
+  </script>
 </body>
 </html>
