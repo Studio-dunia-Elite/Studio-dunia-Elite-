@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Dunia Elite</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background-color: #f7f3ee;
+      color: #2a2a2a;
+    }
+    /* Colors */
+    :root {
+      --brown: #5a3e36;
+      --beige: #f7f3ee;
+      --burgundy: #6b0f1a;
+      --white: #ffffff;
+      --black: #000000;
+    }
+    header {
+      background-color: var(--brown);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--white);
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    nav a {
+      color: var(--white);
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1400&q=80');
+      height: 80vh;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      padding: 20px;
+    }
+    .hero h1 {
+      font-size: 60px;
+      margin: 0;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+    .hero p {
+      font-size: 22px;
+      margin-top: 10px;
+    }
+
+    .section {
+      padding: 80px 40px;
+    }
+    .section-title {
+      font-size: 36px;
+      color: var(--burgundy);
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .service-box {
+      background-color: var(--white);
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+      border-top: 5px solid var(--burgundy);
+    }
+    .service-box h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      color: var(--brown);
+    }
+
+    footer {
+      background-color: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Studio Dunia Elite</div>
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Luxury Visual Identity</h1>
+      <p>تصاميم فاخرة تعكس هوية مشروعك</p>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2 class="section-title">الخدمات</h2>
+    <div class="services">
+      <div class="service-box">
+        <h3>هويات بصرية</h3>
+        <p>إنشاء هوية كاملة للمشاريع بروح فاخرة وأنيقة.</p>
+      </div>
+      <div class="service-box">
+        <h3>منشورات سوشيال ميديا</h3>
+        <p>تصميم محتوى مرئي احترافي ومُلفت.</p>
+      </div>
+      <div class="service-box">
+        <h3>إعلانات</h3>
+        <p>إعلانات عالية الجودة لتمييز مشروعك.</p>
+      </div>
+      <div class="service-box">
+        <h3>شعارات</h3>
+        <p>تصميم لوجوهات فريدة بأسلوب يعكس هوية العلامة.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Studio Dunia Elite — جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
