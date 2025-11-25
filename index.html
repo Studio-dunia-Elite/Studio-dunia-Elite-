@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Studio Dunia Elite</title>
+  <style>
+    :root{
+      --brown:#5a3e36;
+      --beige:#f7f3ee;
+      --burgundy:#6b0f1a;
+      --white:#ffffff;
+      --black:#000000;
+    }
+    body{margin:0;font-family:Arial, sans-serif;background:var(--beige);color:var(--black);direction:rtl}
+    header{background:var(--brown);color:var(--white);padding:18px 28px;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    nav a{color:var(--white);text-decoration:none;margin-left:18px}
+    .hero{height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background-image:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url('');background-size:cover;background-position:center;color:var(--white)}
+    .section{padding:60px 28px}
+    .section-title{color:var(--burgundy);text-align:center;font-size:28px;margin-bottom:30px}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .service-box{background:var(--white);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06);border-top:4px solid var(--burgundy);text-align:center}
+    footer{background:var(--black);color:var(--white);text-align:center;padding:18px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Studio Dunia Elite</div>
+    <nav>
+      <a href="#contact">تواصل</a>
+      <a href="#about">من نحن</a>
+      <a href="#services">الخدمات</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1 style="font-size:40px;margin:0">تصاميم فاخرة تعكس هوية مشروعك</h1>
+      <p style="margin-top:12px;font-size:18px">هويات بصرية - منشورات سوشيال - إعلانات - شعارات</p>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2 class="section-title">الخدمات</h2>
+    <div class="services">
+      <div class="service-box"><h3>هويات بصرية</h3><p>هوية كاملة أنيقة</p></div>
+      <div class="service-box"><h3>منشورات سوشيال</h3><p>تصاميم جاهزة وجذابة</p></div>
+      <div class="service-box"><h3>إعلانات</h3><p>إعلانات احترافية</p></div>
+      <div class="service-box"><h3>شعارات</h3><p>لوغوهات فريدة</p></div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Studio Dunia Elite — جميع الحقوق محفوظة
+  </footer>
+
+  <script>document.getElementById('yr').innerText=new Date().getFullYear()</script>
+</body>
+</html>
